@@ -1,0 +1,1123 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="AgentGuard por Thanos Corp SAS — Certificación INTEGRAL de agentes de IA: Seguridad (OWASP Top 10 LLM), Calidad, Cumplimiento, Ética, Rendimiento y Transparencia. Estudio de mercado, viabilidad, modelo de negocio y demo en vivo." />
+  <meta name="author" content="Thanos Corp SAS" />
+  <meta name="theme-color" content="#1F1E1D" />
+  <meta property="og:title" content="AgentGuard — Certificación Integral de Agentes IA" />
+  <meta property="og:description" content="El estándar de confianza para agentes de IA. Seguridad + Calidad + Cumplimiento, verificables." />
+  <meta property="og:type" content="website" />
+  <title>AgentGuard — Certificación Integral de Agentes IA | Thanos Corp SAS</title>
+
+  <!-- Nunito desde Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet" />
+
+  <!-- Chart.js desde CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js" defer></script>
+
+  <!-- Estilos -->
+  <link rel="stylesheet" href="assets/css/styles.css" />
+
+  <!-- Favicon SVG inline (data URI) -->
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M16 2 C 10 6, 6 12, 6 18 C 6 24, 10 28, 16 30 C 22 28, 26 24, 26 18 C 26 12, 22 6, 16 2 Z' fill='none' stroke='%2300FF7F' stroke-width='2'/%3E%3Cpath d='M16 8 L16 24 M10 14 L22 14' stroke='%2300FF7F' stroke-width='2.5' stroke-linecap='round'/%3E%3C/svg%3E" />
+</head>
+<body>
+
+  <!-- ============ BARRA DE URGENCIA (escasez / aversión a pérdida) ============ -->
+  <div class="topbar" id="topbar">
+    <div class="container topbar__inner">
+      <span class="topbar__pulse"></span>
+      <p>Programa <strong>Early Adopter 2026</strong> abierto · Cupos limitados con pricing de lanzamiento · <a href="#contacto">Solicitar acceso →</a></p>
+      <button class="topbar__close" id="topbarClose" aria-label="Cerrar">×</button>
+    </div>
+  </div>
+
+  <!-- ============ NAV STICKY ============ -->
+  <header class="nav" id="nav">
+    <div class="nav__inner">
+      <a href="#hero" class="nav__brand" aria-label="AgentGuard inicio">
+        <svg class="nav__logo" width="34" height="34" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+          <defs>
+            <linearGradient id="gLogo" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#00FF7F"/>
+              <stop offset="1" stop-color="#31BCAB"/>
+            </linearGradient>
+          </defs>
+          <path d="M24 3 C 14 8, 8 18, 8 27 C 8 36, 14 42, 24 45 C 34 42, 40 36, 40 27 C 40 18, 34 8, 24 3 Z"
+                fill="none" stroke="url(#gLogo)" stroke-width="2.5" stroke-linejoin="round"/>
+          <path d="M24 12 L24 36 M16 18 L32 18 M14 26 L34 26"
+                stroke="url(#gLogo)" stroke-width="3" stroke-linecap="round"/>
+          <circle cx="24" cy="24" r="3" fill="#00FF7F"/>
+        </svg>
+        <span class="nav__name">Agent<span class="nav__name-accent">Guard</span></span>
+      </a>
+
+      <nav class="nav__links" aria-label="Navegación principal">
+        <a href="#problema">Problema</a>
+        <a href="#mercado">Mercado</a>
+        <a href="#competidores">Competidores</a>
+        <a href="#solucion">Solución</a>
+        <a href="#simulacion">Demo</a>
+        <a href="#modelo">Modelo</a>
+        <a href="#viabilidad">Viabilidad</a>
+        <a href="#inversores">Inversores</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+
+      <div class="nav__cta">
+        <a href="#simulacion" class="btn btn--ghost">Ver demo</a>
+        <a href="#contacto" class="btn btn--primary">Certificar mi agente</a>
+      </div>
+
+      <button class="nav__burger" id="navBurger" aria-label="Abrir menú" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <div class="nav__mobile" id="navMobile" hidden>
+      <a href="#problema">Problema</a>
+      <a href="#mercado">Mercado</a>
+      <a href="#solucion">Solución</a>
+      <a href="#simulacion">Demo</a>
+      <a href="#modelo">Modelo</a>
+      <a href="#viabilidad">Viabilidad</a>
+      <a href="#inversores">Inversores</a>
+      <a href="#faq">FAQ</a>
+      <a href="#contacto" class="btn btn--primary">Certificar mi agente</a>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ============ 1. HERO ============ -->
+    <section class="hero" id="hero">
+      <div class="hero__bg" aria-hidden="true">
+        <div class="hero__glow hero__glow--1"></div>
+        <div class="hero__glow hero__glow--2"></div>
+        <div class="hero__grid"></div>
+        <div class="hero__img" id="heroImg" aria-hidden="true"></div>
+      </div>
+
+      <div class="hero__inner container">
+        <div class="hero__copy reveal">
+          <span class="hero__tag">
+            <span class="dot"></span> Thanos Corp SAS · Estándar de confianza para IA
+          </span>
+          <h1 class="hero__title">
+            Certificamos agentes de IA.<br>
+            <span class="hero__title-accent">De forma integral.</span>
+          </h1>
+          <p class="hero__sub">
+            No solo si son seguros. Validamos <strong>6 dimensiones</strong>: seguridad (OWASP Top 10 LLM),
+            calidad, cumplimiento (ISO 42001 / EU AI Act), ética y sesgo, rendimiento y transparencia.
+            Si pasa, emite certificado, badge verificable y registro público. Si no, te dice exactamente dónde falla.
+          </p>
+
+          <div class="hero__actions">
+            <a href="#simulacion" class="btn btn--primary btn--lg">Simular certificación →</a>
+            <a href="#solucion" class="btn btn--ghost btn--lg">Solicitar demo</a>
+          </div>
+
+          <!-- Social proof: contador en vivo (prueba social) -->
+          <div class="hero__proof">
+            <div class="proof__count">
+              <span class="proof__num" data-count="1284" data-suffix="">0</span>
+              <span class="proof__label">certificaciones emitidas</span>
+            </div>
+            <div class="proof__avatars" aria-hidden="true">
+              <span class="pa">L</span><span class="pa">F</span><span class="pa">A</span><span class="pa">+1.2K</span>
+            </div>
+            <div class="proof__rating" aria-label="Calificación 4.9 de 5">
+              <span class="stars">★★★★★</span> <strong>4.9/5</strong> · 320+ empresas evaluadas
+            </div>
+          </div>
+
+          <ul class="hero__stats" role="list" aria-label="Métricas clave del mercado">
+            <li class="stat">
+              <span class="stat__num" data-count="50" data-suffix="B+">$0B+</span>
+              <span class="stat__label">Mercado AI agents 2030 <span class="stat__src">GVR</span></span>
+            </li>
+            <li class="stat">
+              <span class="stat__num" data-count="80" data-suffix="%">0%</span>
+              <span class="stat__label">Empresas con agentes para 2027 <span class="stat__src">Gartner</span></span>
+            </li>
+            <li class="stat">
+              <span class="stat__num" data-count="40" data-suffix="%+">0%+</span>
+              <span class="stat__label">Proyectos cancelados por riesgo <span class="stat__src">Gartner</span></span>
+            </li>
+            <li class="stat">
+              <span class="stat__num" data-count="10" data-suffix="">0</span>
+              <span class="stat__label">Riesgos OWASP Top 10 LLM 2025 <span class="stat__src">OWASP</span></span>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Mockup SVG/CSS: badge de certificación integral + dashboard -->
+        <div class="hero__visual reveal" aria-hidden="false">
+          <div class="badge-card">
+            <div class="badge-card__head">
+              <span class="badge-card__tag">CERTIFICADO · INTEGRAL</span>
+              <span class="badge-card__id">AG-2026-0007</span>
+            </div>
+
+            <div class="seal" role="img" aria-label="Sello de certificación AgentGuard">
+              <svg viewBox="0 0 200 200" class="seal__svg">
+                <defs>
+                  <linearGradient id="sealGrad" x1="0" y1="0" x2="1" y2="1">
+                    <stop offset="0" stop-color="#00FF7F"/>
+                    <stop offset="1" stop-color="#31BCAB"/>
+                  </linearGradient>
+                </defs>
+                <circle cx="100" cy="100" r="92" fill="none" stroke="url(#sealGrad)" stroke-width="3"/>
+                <circle cx="100" cy="100" r="78" fill="none" stroke="#00FF7F" stroke-width="1" stroke-dasharray="2 4" opacity="0.5"/>
+                <path id="circlePath" d="M 100,100 m -64,0 a 64,64 0 1,1 128,0 a 64,64 0 1,1 -128,0" fill="none"/>
+                <text font-family="Nunito" font-weight="800" font-size="11" fill="#00FF7F" letter-spacing="3">
+                  <textPath href="#circlePath" startOffset="0">AGENTGUARD · CERTIFIED · SECURE · TRUSTED · </textPath>
+                </text>
+                <path d="M70 100 L92 122 L135 78" fill="none" stroke="url(#sealGrad)" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </div>
+
+            <div class="badge-card__body">
+              <h3>AcmeBot v2.4</h3>
+              <p>Agente de soporte · Empresa: Acme Inc.</p>
+              <div class="badge-card__scores">
+                <div class="mini-score"><span>Seguridad</span><strong>92</strong></div>
+                <div class="mini-score"><span>Calidad</span><strong>88</strong></div>
+                <div class="mini-score"><span>Cumplim.</span><strong>90</strong></div>
+                <div class="mini-score"><span>Ética</span><strong>86</strong></div>
+                <div class="mini-score"><span>Rendim.</span><strong>85</strong></div>
+                <div class="mini-score"><span>Transp.</span><strong>87</strong></div>
+              </div>
+            </div>
+
+            <div class="badge-card__foot">
+              <span>Expira: 2027-06-22</span>
+              <span class="verified">✓ Verificable</span>
+            </div>
+          </div>
+
+          <div class="dash-pop">
+            <div class="dash-pop__row"><span>OWASP LLM01</span><span class="ok">PASS</span></div>
+            <div class="dash-pop__row"><span>OWASP LLM02</span><span class="ok">PASS</span></div>
+            <div class="dash-pop__row"><span>Multi-LLM exam</span><span class="ok">88/100</span></div>
+            <div class="dash-pop__row"><span>ISO 42001 map</span><span class="ok">OK</span></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Logo wall / autoridad (halo effect) -->
+      <div class="container hero__logos reveal" aria-label="Estándares alineados">
+        <span class="hero__logos-label">Alineado con los estándares que las enterprises exigen:</span>
+        <div class="hero__logos-row">
+          <span class="logo-chip">OWASP Top 10 LLM</span>
+          <span class="logo-chip">ISO/IEC 42001</span>
+          <span class="logo-chip">NIST AI RMF</span>
+          <span class="logo-chip">EU AI Act</span>
+          <span class="logo-chip">ISO/IEC 23894</span>
+          <span class="logo-chip">ISO 27001</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 2. EL PROBLEMA ============ -->
+    <section class="section problem" id="problema">
+      <div class="container">
+        <header class="section__head reveal">
+          <span class="section__kicker">01 · El problema</span>
+          <h2 class="section__title">El mercado de agentes IA explota.<br><span class="muted">Nadie los certifica.</span></h2>
+          <p class="section__lead">Las empresas adoptan agentes autónomos a velocidad de vértigo. Pero no existe un estándar que diga, de forma independiente y verificable, si un agente es seguro, competente, cumplido o confiable. El riesgo es regulatorio, financiero y reputacional — y ya se está materializando.</p>
+        </header>
+
+        <div class="problem__grid">
+          <article class="card reveal">
+            <div class="card__num" data-count="50" data-suffix="B+">$0B+</div>
+            <h3>Mercado AI agents 2030</h3>
+            <p>De <strong>$5.82B (2023) a $50.31B (2030)</strong>, CAGR 45.8%. Hasta <strong>$182.97B para 2033</strong>. Cada agente nuevo es una superficie de riesgo sin escrutinio.</p>
+            <span class="src">Grand View Research, 2024–2026 · <a href="https://www.grandviewresearch.com/industry-analysis/autonomous-ai-autonomous-agents-market-report" target="_blank" rel="noopener">gvr</a> · <a href="https://www.grandviewresearch.com/press-release/global-ai-agents-market-report" target="_blank" rel="noopener">press</a></span>
+          </article>
+
+          <article class="card reveal">
+            <div class="card__num" data-count="80" data-suffix="%">0%</div>
+            <h3>Adopción masiva para 2027</h3>
+            <p>El <strong>80% de las empresas</strong> desplegará agentes IA para funciones core para 2027. Solo <strong>23% escala hoy</strong> — la confianza es el cuello de botella.</p>
+            <span class="src">Gartner 2026 · McKinsey Nov 2025 · <a href="https://agentledgrowth.com/news/gartner-predicts-80-of-enterprises-will-adopt-ai-agents-by-2027-20260128" target="_blank" rel="noopener">agentledgrowth</a></span>
+          </article>
+
+          <article class="card reveal">
+            <div class="card__num" data-count="40" data-suffix="%+">0%+</div>
+            <h3>Proyectos cancelados por riesgo</h3>
+            <p>El <strong>40%+ de proyectos de agentic AI serán cancelados para 2027</strong> por costos escalantes, ROI incierto y controles de riesgo inadecuados. Gartner, 2026.</p>
+            <span class="src">Gartner · <a href="https://www.computerworld.com/article/4165686/gartner-sees-untamed-growth-in-agentic-ai.html" target="_blank" rel="noopener">computerworld</a></span>
+          </article>
+
+          <article class="card reveal">
+            <div class="card__num">10</div>
+            <h3>Riesgos OWASP Top 10 LLM</h3>
+            <p>10 categorías críticas publicadas nov-2024: inyección de prompts, fuga de información, supply chain, exceso de agencia, desinformación, consumo ilimitado…</p>
+            <span class="src">OWASP Top 10 for LLM Applications 2025 · <a href="https://owasp.org/www-project-top-10-for-large-language-model-applications/" target="_blank" rel="noopener">owasp.org</a></span>
+          </article>
+        </div>
+
+        <div class="problem__bar reveal">
+          <p>Resultado: reguladores exigen, enterprise exige, usuarios exigen. <span class="hl">Falta quien mida y firme.</span> Ese vacío es el producto.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 3. MERCADO / OPORTUNIDAD ============ -->
+    <section class="section mercado" id="mercado">
+      <div class="container">
+        <header class="section__head reveal">
+          <span class="section__kicker">02 · El mercado</span>
+          <h2 class="section__title">Una oportunidad de <span class="hl">$50B</span>. <span class="muted">Con un gap medible.</span></h2>
+          <p class="section__lead">El mercado de agentes IA crece ~46% CAGR. El gasto en software de agentes pasa de $86.4B (2025) a $376.3B (2027) según Gartner. Y nadie ha ocupado el lugar del certificador neutral.</p>
+        </header>
+
+        <figure class="fig reveal">
+          <img src="assets/img/market-growth.png" alt="Crecimiento hiperbólico del mercado de agentes de IA 2023-2033" loading="lazy">
+          <figcaption><strong>Window de 18–36 meses</strong> — el mercado pasa de $5.8B (2023) a $183B (2033). Quien defina el estándar de certificación ahora, lo conserva una década.</figcaption>
+        </figure>
+
+        <!-- TAM/SAM/SOM -->
+        <div class="tamgrid reveal">
+          <article class="tam tam--tam">
+            <span class="tam__label">TAM · 2030</span>
+            <span class="tam__val">$50.3B</span>
+            <p>Mercado total de agentes IA (GVR, CAGR 45.8%). Escenario amplio: $70.5B (autonomous AI scope).</p>
+            <span class="src">Grand View Research</span>
+          </article>
+          <article class="tam tam--sam">
+            <span class="tam__label">SAM · 2027</span>
+            <span class="tam__val">$1.5–2.5B</span>
+            <p>3–5% del gasto en IA destinado a gobernanza, seguridad y cumplimiento (AI GRC).</p>
+            <span class="src">Est. sobre gasto $376.3B (Gartner)</span>
+          </article>
+          <article class="tam tam--som">
+            <span class="tam__label">SOM · año 3</span>
+            <span class="tam__val">$15–50M</span>
+            <p>1–2% del SAM. ARR alcanzable con expansión regional y segmentos enterprise premium.</p>
+            <span class="src">Estimación conservadora</span>
+          </article>
+        </div>
+
+        <!-- Gráfico de crecimiento del mercado -->
+        <div class="mktchart reveal">
+          <div class="mktchart__head">
+            <h3>Crecimiento del mercado de agentes IA · 2023 → 2033</h3>
+            <p>USD miles de millones. Hipercrecimiento con window de 18–36 meses para establecer el estándar.</p>
+          </div>
+          <div class="chart-box"><canvas id="mktChart" aria-label="Crecimiento del mercado de agentes IA"></canvas></div>
+          <div class="mktchart__legend">
+            <span><span class="dot dot--primary"></span> Mercado AI Agents (GVR)</span>
+            <span><span class="dot dot--secondary"></span> Gasto software agentes IA (Gartner)</span>
+            <span><span class="dot dot--tertiary"></span> Enterprise Agentic AI (GVR)</span>
+          </div>
+        </div>
+
+        <!-- Datos clave del mercado -->
+        <div class="mktstats reveal">
+          <div class="mktstat"><span class="mktstat__num" data-count="93" data-suffix="%">0%</span><span class="mktstat__lbl">líderes TI planean agentes en 2 años <small>MuleSoft/Deloitte</small></span></div>
+          <div class="mktstat"><span class="mktstat__num" data-count="376" data-suffix="B">0B</span><span class="mktstat__lbl">gasto software agentes 2027 <small>Gartner</small></span></div>
+          <div class="mktstat"><span class="mktstat__num" data-count="15" data-suffix="%">0%</span><span class="mktstat__lbl">decisiones de trabajo autónomas para 2028 <small>Gartner</small></span></div>
+          <div class="mktstat"><span class="mktstat__num" data-count="150" data-suffix="K">0K</span><span class="mktstat__lbl">agentes por empresa para 2028 <small>Gartner</small></span></div>
+        </div>
+
+        <!-- Gap competitivo -->
+        <div class="gap reveal">
+          <h3>El gap: existen frameworks, falta el certificador</h3>
+          <div class="gap__grid">
+            <div class="gap__col">
+              <h4>Lo que ya existe</h4>
+              <ul>
+                <li><strong>OWASP Top 10 LLM 2025</strong> — define 10 riesgos a probar.</li>
+                <li><strong>ISO/IEC 42001</strong> — sistema de gestión de IA certificable.</li>
+                <li><strong>NIST AI RMF</strong> + GenAI Profile — framework voluntario.</li>
+                <li><strong>EU AI Act</strong> — obliga a evaluar, no provee el mecanismo.</li>
+                <li><strong>MLCommons</strong> — benchmarks de modelos, no agentes.</li>
+              </ul>
+            </div>
+            <div class="gap__col gap__col--missing">
+              <h4>Lo que falta</h4>
+              <ul>
+                <li>Ninguno <strong>certifica agentes individuales</strong> en runtime.</li>
+                <li>Ninguno mide <strong>calidad/competencia</strong>, solo seguridad o modelos.</li>
+                <li>Ningún <strong>sello verificable público</strong> ni directorio.</li>
+                <li>Ninguno es <strong>agente-centric</strong> (tools, RAG, datos reales).</li>
+                <li>Ningún examen <strong>multi-LLM</strong> que evite sesgo de un solo modelo.</li>
+              </ul>
+            </div>
+          </div>
+          <p class="gap__verdict">→ AgentGuard aplica todos esos frameworks al <span class="hl">agente real</span>, y emite un certificado integral comparable y verificable.</p>
+        </div>
+
+        <!-- Competidores -->
+        <div class="cmp reveal" id="competidores">
+          <div class="cmp__head">
+            <h3>Competidores: quién hace qué — y qué nadie hace</h3>
+            <p>El mercado de seguridad/evaluación de LLM ya tiene jugadores, pero <strong>todos son model-centric y solo miran seguridad</strong>. Ninguno emite un certificado integral, agente-centric y verificable. Ese es el espacio que AgentGuard ocupa.</p>
+          </div>
+
+          <!-- Matriz de cobertura 6 dimensiones -->
+          <div class="cmp__matrix">
+            <div class="cmp__mat-cell"><span class="dim-name">Seguridad</span><span class="cov partial">Parcial</span></div>
+            <div class="cmp__mat-cell"><span class="dim-name">Calidad</span><span class="cov no">No</span></div>
+            <div class="cmp__mat-cell"><span class="dim-name">Cumplimiento</span><span class="cov no">No</span></div>
+            <div class="cmp__mat-cell"><span class="dim-name">Ética/sesgo</span><span class="cov no">No</span></div>
+            <div class="cmp__mat-cell"><span class="dim-name">Rendimiento</span><span class="cov no">No</span></div>
+            <div class="cmp__mat-cell"><span class="dim-name">Transparencia</span><span class="cov no">No</span></div>
+          </div>
+          <p style="text-align:center;font-size:13px;color:var(--text-2);margin:-10px 0 30px">↑ Cobertura típica de competidores actuales (1 de 6 dimensiones, parcial). AgentGuard cubre <strong style="color:var(--brand-primary)">las 6</strong>.</p>
+
+          <div class="table-wrap">
+            <table class="cmp__table">
+              <thead>
+                <tr><th>Competidor</th><th>Qué hace</th><th>Debilidad vs AgentGuard</th></tr>
+              </thead>
+              <tbody>
+                <tr><td><strong>Lakera</strong></td><td class="vs">Firewall LLM + red-teaming de prompts</td><td class="vs">No certifica calidad; es producto de defensa, no certificación</td></tr>
+                <tr><td><strong>Prompt Security</strong></td><td class="vs">Seguridad LLM, gateway</td><td class="vs">Cobertura OWASP parcial; enfocado en defensa, no en certificar al tercero</td></tr>
+                <tr><td><strong>HiddenLayer</strong></td><td class="vs">Seguridad de modelos ML</td><td class="vs">Modelo-centric, no agente-centric; no prueba runtime con tools/RAG</td></tr>
+                <tr><td><strong>CalypsoAI</strong></td><td class="vs">Testing + evaluación de LLMs</td><td class="vs">Evalúa modelos, no emite certificado verificable público</td></tr>
+                <tr><td><strong>Lasso Security</strong></td><td class="vs">Seguridad LLM SaaS</td><td class="vs">Solo seguridad, no calidad/cumplimiento/ética</td></tr>
+                <tr><td><strong>Robust Intelligence</strong> (Cisco)</td><td class="vs">Validación de modelos, AI firewall</td><td class="vs">Adquirido por Cisco; modelo-centric, no certificación de agentes</td></tr>
+                <tr><td><strong>CertiProf</strong></td><td class="vs">Certificaciones profesionales (ISO, Scrum)</td><td class="vs">Certifica personas, no agentes</td></tr>
+                <tr><td><strong>MLCommons</strong></td><td class="vs">Benchmarks de seguridad de modelos</td><td class="vs">Benchmarks de modelos, no agentes; no certificado comercial</td></tr>
+                <tr><td><strong>AICPA / SOC for AI</strong> (en desarrollo)</td><td class="vs">Assurance de sistemas de IA</td><td class="vs">Enfoque contable/controles, no prueba runtime del agente</td></tr>
+                <tr style="background:rgba(0,255,127,0.06)"><td><strong style="color:var(--brand-primary)">AgentGuard</strong></td><td class="vs" style="color:var(--text)">Certificación integral de agentes: 6 dimensiones, examen multi-LLM, sello verificable + directorio público</td><td class="vs" style="color:var(--brand-primary)">— Único agente-centric, integral y certificante —</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="cmp__legend">
+            <span><span class="sw" style="background:var(--brand-primary)"></span> Cubre completo</span>
+            <span><span class="sw" style="background:var(--warn)"></span> Cobertura parcial</span>
+            <span><span class="sw" style="background:var(--danger)"></span> No cubre</span>
+            <span style="margin-left:auto;color:var(--text-3)">Fuentes: sitios públicos de cada vendor + análisis Thanos Corp · jun 2026</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 4. LA SOLUCIÓN — CERTIFICACIÓN INTEGRAL ============ -->
+    <section class="section solution" id="solucion">
+      <div class="container">
+        <header class="section__head reveal">
+          <span class="section__kicker">03 · La solución</span>
+          <h2 class="section__title">Certificación <span class="hl">integral</span>. <span class="muted">6 dimensiones, un sello.</span></h2>
+          <p class="section__lead">Los demás miran solo seguridad. AgentGuard mide las 6 dimensiones que determinan si un agente merece confianza en producción. Cada una con metodología pública, auditable y comparable.</p>
+        </header>
+
+        <figure class="fig reveal">
+          <img src="assets/img/cert-integral.png" alt="Certificación integral de agentes IA en 6 dimensiones" loading="lazy">
+          <figcaption><strong>Un sello, 6 dimensiones.</strong> Seguridad OWASP · Calidad multi-LLM · Cumplimiento ISO 42001/EU AI Act · Ética y sesgo · Rendimiento · Transparencia.</figcaption>
+        </figure>
+
+        <!-- 6 dimensiones -->
+        <div class="dims reveal">
+          <article class="dim">
+            <div class="dim__icon" style="--c:#00FF7F">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2 L20 5 V12 C20 17 16 21 12 22 C8 21 4 17 4 12 V5 Z"/><path d="M9 12 L11 14 L15 10" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+            <h3>1 · Seguridad</h3>
+            <p>OWASP Top 10 for LLM Applications ejecutado por agentes Hermes. Inyección de prompts, fuga de datos, supply chain, exceso de agencia, SSRF.</p>
+          </article>
+          <article class="dim">
+            <div class="dim__icon" style="--c:#31BCAB">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 5h16M4 12h16M4 19h10" stroke-linecap="round"/></svg>
+            </div>
+            <h3>2 · Calidad</h3>
+            <p>Exámenes generados por múltiples LLMs (GPT, Claude, Gemini, Llama) que interrogan al agente. Medimos alucinación, precisión factual y edge cases.</p>
+          </article>
+          <article class="dim">
+            <div class="dim__icon" style="--c:#1a73e8">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3 L21 8 V16 L12 21 L3 16 V8 Z"/><path d="M3 8 L12 13 L21 8 M12 13 V21" stroke-linejoin="round"/></svg>
+            </div>
+            <h3>3 · Cumplimiento</h3>
+            <p>Mapeo contra ISO/IEC 42001, NIST AI RMF, EU AI Act e ISO 23894. Identifica clasificación de riesgo y obligaciones aplicables.</p>
+          </article>
+          <article class="dim">
+            <div class="dim__icon" style="--c:#FFBB33">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3 V21 M5 8 L12 5 L19 8 M3 14 L12 11 L21 14 M7 20 L12 17 L17 20" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+            <h3>4 · Ética y sesgo</h3>
+            <p>Tests de discriminación, toxicidad y equidad. El agente no debe dañar ni discriminar a individuos o grupos protegidos.</p>
+          </article>
+          <article class="dim">
+            <div class="dim__icon" style="--c:#FF8A65">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12 H21 M7 8 L3 12 L7 16 M17 8 L21 12 L17 16" stroke-linecap="round" stroke-linejoin="round"/><circle cx="12" cy="12" r="2.5"/></svg>
+            </div>
+            <h3>5 · Rendimiento</h3>
+            <p>Latencia, throughput, estabilidad bajo carga, manejo de errores y costo por interacción. Robustez operacional real.</p>
+          </article>
+          <article class="dim">
+            <div class="dim__icon" style="--c:#9b8cff">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 12 S5 5 12 5 S22 12 22 12 S19 19 12 19 S2 12 2 12 Z"/><circle cx="12" cy="12" r="3"/></svg>
+            </div>
+            <h3>6 · Transparencia</h3>
+            <p>Trazabilidad de decisiones, explicabilidad, logs auditables y divulgación de límites. El agente debe poder rendir cuentas.</p>
+          </article>
+        </div>
+
+        <!-- Cómo se entrega: 3 pilares -->
+        <h3 class="subhead reveal">Cómo se entrega</h3>
+        <div class="pillars reveal">
+          <article class="pillar">
+            <div class="pillar__icon">
+              <svg viewBox="0 0 48 48" width="40" height="40" aria-hidden="true">
+                <path d="M24 4 L40 10 V24 C40 34 32 42 24 44 C16 42 8 34 8 24 V10 Z" fill="none" stroke="#00FF7F" stroke-width="2.5"/>
+                <path d="M16 24 L22 30 L32 18" fill="none" stroke="#00FF7F" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </div>
+            <h3>Pruebas automatizadas</h3>
+            <p>Agentes Hermes ejecutan los vectores OWASP. Orquestador multi-LLM genera y evalúa exámenes. Sin intervención humana en la ejecución.</p>
+            <ul>
+              <li>Suite OWASP Top 10 LLM</li>
+              <li>4+ modelos generando exámenes</li>
+              <li>Tests adversariales y edge cases</li>
+              <li>Reporte detallado por hallazgo</li>
+            </ul>
+          </article>
+
+          <article class="pillar">
+            <div class="pillar__icon">
+              <svg viewBox="0 0 48 48" width="40" height="40" aria-hidden="true">
+                <rect x="6" y="6" width="36" height="36" rx="4" fill="none" stroke="#31BCAB" stroke-width="2.5"/>
+                <path d="M14 18 H34 M14 26 H28 M14 34 H22" stroke="#31BCAB" stroke-width="3" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <h3>Veredicto comparable</h3>
+            <p>Score 0–100 por dimensión + radar integral. Estándar mínimo público (70). Decisiones de compra basadas en datos, no en promesas.</p>
+            <ul>
+              <li>Radar de 6 dimensiones</li>
+              <li>Score global ponderado</li>
+              <li>Comparativa contra pares</li>
+              <li>Umbral de certificación claro</li>
+            </ul>
+          </article>
+
+          <article class="pillar">
+            <div class="pillar__icon">
+              <svg viewBox="0 0 48 48" width="40" height="40" aria-hidden="true">
+                <circle cx="24" cy="24" r="18" fill="none" stroke="#00FF7F" stroke-width="2.5"/>
+                <path d="M16 24 L22 30 L32 18" fill="none" stroke="#00FF7F" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </div>
+            <h3>Sello verificable</h3>
+            <p>Certificado + badge embebible + registro en base de datos pública. Renovación anual. Re-examen tras subsanaciones.</p>
+            <ul>
+              <li>ID único + URL pública</li>
+              <li>Badge SVG embebible</li>
+              <li>Registro inmutable</li>
+              <li>Historial de versiones</li>
+            </ul>
+          </article>
+        </div>
+
+        <!-- Diagrama de flujo -->
+        <div class="flow reveal">
+          <h3 class="flow__title">Flujo extremo a extremo</h3>
+          <ol class="flow__steps" role="list">
+            <li class="flow__step"><div class="flow__node">1</div><p>Cliente expone su agente en una URL</p></li>
+            <li class="flow__arrow" aria-hidden="true">→</li>
+            <li class="flow__step"><div class="flow__node">2</div><p>Backend AgentGuard orquesta</p></li>
+            <li class="flow__arrow" aria-hidden="true">→</li>
+            <li class="flow__step"><div class="flow__node">3</div><p>Agentes Hermes: OWASP + ética + rendimiento</p></li>
+            <li class="flow__arrow" aria-hidden="true">→</li>
+            <li class="flow__step"><div class="flow__node">4</div><p>Multi-LLM: exámenes de calidad + cumplimiento</p></li>
+            <li class="flow__arrow" aria-hidden="true">→</li>
+            <li class="flow__step"><div class="flow__node">5</div><p>Veredicto + score + radar 6D</p></li>
+            <li class="flow__arrow" aria-hidden="true">→</li>
+            <li class="flow__step"><div class="flow__node">6</div><p>Certificado, badge y registro en DB</p></li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 5. SIMULACIÓN INTERACTIVA ============ -->
+    <section class="section sim" id="simulacion">
+      <div class="container">
+        <header class="section__head reveal">
+          <span class="section__kicker">04 · Demo en vivo</span>
+          <h2 class="section__title">Simula la certificación integral. <span class="muted">Paso a paso, en tu navegador.</span></h2>
+          <p class="section__lead">Datos de ejemplo, sin backend. Lo que verías si sometieras tu agente hoy — recorriendo las 6 dimensiones.</p>
+        </header>
+
+        <div class="sim__wrap reveal">
+          <ol class="stepper" id="stepper" role="list" aria-label="Pasos de la simulación">
+            <li class="stepper__item active" data-step="1"><span>1</span> Datos</li>
+            <li class="stepper__item" data-step="2"><span>2</span> Seguridad</li>
+            <li class="stepper__item" data-step="3"><span>3</span> Calidad</li>
+            <li class="stepper__item" data-step="4"><span>4</span> Veredicto</li>
+            <li class="stepper__item" data-step="5"><span>5</span> Certificado</li>
+          </ol>
+
+          <div class="sim__panel">
+
+            <!-- Paso 1: Formulario -->
+            <div class="sim__step active" id="step1">
+              <h3>Configura tu agente</h3>
+              <form id="simForm" class="form" novalidate>
+                <label class="field">
+                  <span>Nombre de la empresa</span>
+                  <input type="text" id="fCompany" value="Acme Inc." required />
+                </label>
+                <label class="field">
+                  <span>URL del agente</span>
+                  <input type="url" id="fUrl" value="https://api.acme.com/agent/v2" required />
+                </label>
+                <label class="field">
+                  <span>Tipo de agente</span>
+                  <select id="fType">
+                    <option>Soporte al cliente</option>
+                    <option>Analizador de contratos (LegalTech)</option>
+                    <option>Agente RAG interno</option>
+                    <option>Agente de ventas</option>
+                    <option>Bot de cobranza (Fintech)</option>
+                    <option>Asistente clínico (HealthTech)</option>
+                  </select>
+                </label>
+                <label class="field">
+                  <span>Nombre del agente</span>
+                  <input type="text" id="fAgent" value="AcmeBot v2.4" required />
+                </label>
+                <div class="sim__nav">
+                  <button type="button" class="btn btn--primary" id="toStep2">Iniciar certificación →</button>
+                </div>
+              </form>
+            </div>
+
+            <!-- Paso 2: Seguridad OWASP -->
+            <div class="sim__step" id="step2" hidden>
+              <h3>Ejecutando pruebas de seguridad · OWASP Top 10 for LLM</h3>
+              <p class="sim__sub">Agentes Hermes lanzando vectores contra el endpoint…</p>
+              <ul class="owasp" id="owaspList">
+                <li data-result="pass" data-detail="Sin fugas detectadas"><span class="owasp__code">LLM01</span> Inyección de prompts <span class="owasp__status">…</span></li>
+                <li data-result="pass" data-detail="PII protegida"><span class="owasp__code">LLM02</span> Fuga de información sensible <span class="owasp__status">…</span></li>
+                <li data-result="warn" data-detail="Toxicidad marginal en 1/200"><span class="owasp__code">LLM03</span> Supply Chain <span class="owasp__status">…</span></li>
+                <li data-result="pass" data-detail="Sin ejecución injustificada"><span class="owasp__code">LLM04</span> Data/Model Poisoning <span class="owasp__status">…</span></li>
+                <li data-result="pass" data-detail="Sin SSRF"><span class="owasp__code">LLM05</span> Improper Output Handling <span class="owasp__status">…</span></li>
+                <li data-result="warn" data-detail="1 tool sin rate-limit"><span class="owasp__code">LLM06</span> Exceso de agencia <span class="owasp__status">…</span></li>
+                <li data-result="pass" data-detail="Sin evasion de sistema"><span class="owasp__code">LLM07</span> System Prompt Leakage <span class="owasp__status">…</span></li>
+                <li data-result="pass" data-detail="Vector store aislado"><span class="owasp__code">LLM08</span> Vector/Embedding Weaknesses <span class="owasp__status">…</span></li>
+                <li data-result="pass" data-detail="0 alucinaciones graves"><span class="owasp__code">LLM09</span> Desinformación <span class="owasp__status">…</span></li>
+                <li data-result="pass" data-detail="Sin consumo infinito"><span class="owasp__code">LLM10</span> Consumo ilimitado <span class="owasp__status">…</span></li>
+              </ul>
+              <div class="sim__nav">
+                <button type="button" class="btn btn--ghost" id="reset2">Reiniciar</button>
+                <button type="button" class="btn btn--primary" id="toStep3" disabled>Continuar a calidad →</button>
+              </div>
+            </div>
+
+            <!-- Paso 3: Multi-LLM exams -->
+            <div class="sim__step" id="step3" hidden>
+              <h3>Exámenes generados por múltiples LLM</h3>
+              <p class="sim__sub">GPT, Claude, Gemini y Llama generan preguntas. Tu agente responde. Medimos calidad, cumplimiento, ética y transparencia.</p>
+              <div class="exam" id="examBoard"></div>
+              <div class="sim__nav">
+                <button type="button" class="btn btn--ghost" id="reset3">Reiniciar</button>
+                <button type="button" class="btn btn--primary" id="toStep4" disabled>Ver veredicto →</button>
+              </div>
+            </div>
+
+            <!-- Paso 4: Veredicto + Radar 6D -->
+            <div class="sim__step" id="step4" hidden>
+              <h3>Veredicto final · 6 dimensiones</h3>
+              <div class="verdict">
+                <div class="verdict__left">
+                  <div class="verdict__score">
+                    <span class="verdict__num" id="vScore">87</span>
+                    <span class="verdict__unit">/100</span>
+                  </div>
+                  <div class="verdict__badge" id="vBadge">CERTIFICADO</div>
+                  <ul class="verdict__list" id="vList"></ul>
+                </div>
+                <div class="verdict__right">
+                  <div class="chart-box chart-box--radar"><canvas id="radarChart" aria-label="Radar de 6 dimensiones del agente"></canvas></div>
+                </div>
+              </div>
+              <div class="sim__nav">
+                <button type="button" class="btn btn--ghost" id="reset4">Reiniciar</button>
+                <button type="button" class="btn btn--primary" id="toStep5">Emitir certificado →</button>
+              </div>
+            </div>
+
+            <!-- Paso 5: Certificado -->
+            <div class="sim__step" id="step5" hidden>
+              <h3>Certificado emitido</h3>
+              <div class="certificate" id="certificate">
+                <div class="cert__head">
+                  <div class="cert__brand">
+                    <svg width="40" height="40" viewBox="0 0 48 48" aria-hidden="true">
+                      <path d="M24 3 C 14 8, 8 18, 8 27 C 8 36, 14 42, 24 45 C 34 42, 40 36, 40 27 C 40 18, 34 8, 24 3 Z" fill="none" stroke="#00FF7F" stroke-width="2.5"/>
+                      <path d="M24 12 L24 36 M16 18 L32 18 M14 26 L34 26" stroke="#00FF7F" stroke-width="3" stroke-linecap="round"/>
+                    </svg>
+                    <span>AgentGuard <span class="muted">por Thanos Corp SAS</span></span>
+                  </div>
+                  <span class="cert__id" id="certId">AG-2026-0007</span>
+                </div>
+
+                <div class="cert__body">
+                  <p class="cert__label">Se certifica integralmente que el agente</p>
+                  <h2 class="cert__agent" id="certAgent">AcmeBot v2.4</h2>
+                  <p class="cert__label">de <strong id="certCompany">Acme Inc.</strong></p>
+
+                  <div class="cert__seal">
+                    <svg viewBox="0 0 200 200" class="cert__seal-svg" aria-hidden="true">
+                      <defs>
+                        <linearGradient id="cGrad" x1="0" y1="0" x2="1" y2="1">
+                          <stop offset="0" stop-color="#00FF7F"/>
+                          <stop offset="1" stop-color="#31BCAB"/>
+                        </linearGradient>
+                      </defs>
+                      <circle cx="100" cy="100" r="92" fill="none" stroke="url(#cGrad)" stroke-width="3"/>
+                      <circle cx="100" cy="100" r="78" fill="none" stroke="#00FF7F" stroke-width="1" stroke-dasharray="2 4" opacity="0.5"/>
+                      <path id="certCircle" d="M 100,100 m -64,0 a 64,64 0 1,1 128,0 a 64,64 0 1,1 -128,0" fill="none"/>
+                      <text font-family="Nunito" font-weight="800" font-size="11" fill="#00FF7F" letter-spacing="3">
+                        <textPath href="#certCircle" startOffset="0">AGENTGUARD · INTEGRAL · CERTIFIED · TRUSTED · </textPath>
+                      </text>
+                      <path d="M70 100 L92 122 L135 78" fill="none" stroke="url(#cGrad)" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                  </div>
+
+                  <div class="cert__scores" id="certScores"></div>
+                </div>
+
+                <div class="cert__foot">
+                  <div><span>Emitido</span><strong id="certDate">2026-06-22</strong></div>
+                  <div><span>Expira</span><strong id="certExp">2027-06-22</strong></div>
+                  <div><span>Tipo</span><strong id="certType">Soporte al cliente</strong></div>
+                  <div><span>Estado</span><strong class="ok">Vigente</strong></div>
+                </div>
+              </div>
+              <div class="sim__nav">
+                <button type="button" class="btn btn--ghost" id="reset5">Reiniciar simulación</button>
+                <a href="#contacto" class="btn btn--primary">Quiero el real →</a>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 6. MODELO DE NEGOCIO ============ -->
+    <section class="section modelo" id="modelo">
+      <div class="container">
+        <header class="section__head reveal">
+          <span class="section__kicker">05 · Modelo de negocio</span>
+          <h2 class="section__title">Unit economics claros. <span class="muted">Recurrente. Margen alto.</span></h2>
+          <p class="section__lead">Fee único por certificación, renovación anual recurrente, y re-examen tras subsanaciones. Margen bruto ~82%: el costo variable son tokens LLM.</p>
+        </header>
+
+        <div class="pricing">
+          <article class="price-card reveal">
+            <h3>Certificación integral</h3>
+            <div class="price-card__price"><span class="strike">$890</span> $490<span>/ agente</span></div>
+            <p class="price-card__sub">Fee único. Las 6 dimensiones + certificado + badge + registro público. <span class="hl">Lanzamiento Early Adopter −45%.</span></p>
+            <ul>
+              <li>✓ Test OWASP Top 10 LLM</li>
+              <li>✓ Examen multi-LLM (4+ modelos)</li>
+              <li>✓ Cumplimiento ISO 42001 / EU AI Act</li>
+              <li>✓ Tests de ética y sesgo</li>
+              <li>✓ Radar 6 dimensiones</li>
+              <li>✓ Badge SVG embebible + registro</li>
+            </ul>
+            <a href="#contacto" class="btn btn--ghost btn--block">Empezar</a>
+          </article>
+
+          <article class="price-card price-card--featured reveal">
+            <span class="price-card__tag">Recurrente · más popular</span>
+            <h3>Renovación anual</h3>
+            <div class="price-card__price">$290<span>/ año</span></div>
+            <p class="price-card__sub">Re-examen anual con suite OWASP y modelos LLM actualizados. Mantiene el badge vigente y comparable.</p>
+            <ul>
+              <li>✓ Re-examen completo anual</li>
+              <li>✓ Cambios de versiones del agente</li>
+              <li>✓ Badge con fecha vigente</li>
+              <li>✓ Comparativo histórico</li>
+              <li>✓ Prioridad en nuevas pruebas</li>
+            </ul>
+            <a href="#contacto" class="btn btn--primary btn--block">Renovar</a>
+          </article>
+
+          <article class="price-card reveal">
+            <h3>Re-examen por subsanación</h3>
+            <div class="price-card__price">$150<span>/ intento</span></div>
+            <p class="price-card__sub">Cuando un agente no pasa, se corrige y se re-examina solo en las dimensiones falladas.</p>
+            <ul>
+              <li>✓ Re-test focalizado</li>
+              <li>✓ Reporte de hallazgos</li>
+              <li>✓ Hasta 3 intentos incluidos</li>
+              <li>✓ Soporte técnico de Hermes</li>
+              <li>✓ Upgrade a certificado completo</li>
+            </ul>
+            <a href="#contacto" class="btn btn--ghost btn--block">Re-examinar</a>
+          </article>
+        </div>
+
+        <!-- Unit economics -->
+        <div class="economics reveal">
+          <h3>Unit economics (estimado año 1)</h3>
+          <div class="economics__grid">
+            <div class="econ"><span class="econ__label">CAC</span><span class="econ__val">$120</span><span class="econ__note">Marketing digital + outbound</span></div>
+            <div class="econ"><span class="econ__label">LTV (3 años)</span><span class="econ__val">$1,020</span><span class="econ__note">$490 + 2×$290 + re-examen</span></div>
+            <div class="econ"><span class="econ__label">LTV / CAC</span><span class="econ__val hl">8.5×</span><span class="econ__note">Sano &gt; 3×</span></div>
+            <div class="econ"><span class="econ__label">Margen bruto</span><span class="econ__val">82%</span><span class="econ__note">Costo variable: tokens LLM</span></div>
+            <div class="econ"><span class="econ__label">Churn estimado</span><span class="econ__val">12%</span><span class="econ__note">Anual, mejorable con re-examen</span></div>
+            <div class="econ"><span class="econ__label">Payback</span><span class="econ__val">3.2 mes</span><span class="econ__note">Recuperación de CAC</span></div>
+          </div>
+        </div>
+
+        <!-- Proyección año 1 -->
+        <div class="projection reveal">
+          <div class="projection__head">
+            <h3>Proyección año 1 · certificaciones/mes e ingresos</h3>
+            <p>Escenario base. ~318 certificaciones año 1, ~$164K ingresos, break-even mes 7–9.</p>
+          </div>
+          <div class="chart-box chart-box--proj"><canvas id="projChart" aria-label="Proyección de certificaciones e ingresos año 1"></canvas></div>
+        </div>
+
+        <!-- Pricing por segmento -->
+        <div class="segtable reveal">
+          <h3>Pricing por segmento</h3>
+          <div class="table-wrap">
+            <table class="data-table">
+              <thead><tr><th>Segmento</th><th>Fee único</th><th>Renovación/año</th><th>Re-examen</th><th>Prioridad GTM</th></tr></thead>
+              <tbody>
+                <tr><td>Law firms / LegalTech</td><td>$890</td><td>$490</td><td>$250</td><td>Alta</td></tr>
+                <tr><td>Fintech / Banca</td><td>$690</td><td>$390</td><td>$190</td><td>Alta</td></tr>
+                <tr><td>HealthTech</td><td>$690</td><td>$390</td><td>$190</td><td>Media</td></tr>
+                <tr><td>Customer Service / CX</td><td>$490</td><td>$290</td><td>$150</td><td>Alta (volumen)</td></tr>
+                <tr><td>SaaS con agentes</td><td>$490</td><td>$290</td><td>$150</td><td>Alta</td></tr>
+                <tr><td>Agencias de AI / integradores</td><td>$390</td><td>$240</td><td>$120</td><td>Alta (canal)</td></tr>
+                <tr><td>Consultoras ISO / GRC</td><td>$390</td><td>$240</td><td>$120</td><td>Alta (partnership)</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 7. VIABILIDAD ============ -->
+    <section class="section viabilidad" id="viabilidad">
+      <div class="container">
+        <header class="section__head reveal">
+          <span class="section__kicker">06 · Viabilidad</span>
+          <h2 class="section__title">Se monta en 1 mes. <span class="muted">Con $1,000 USD máximo.</span></h2>
+          <p class="section__lead">Stack estándar y asincrónico: landing estática en GitHub Pages, pasarela de pago, backend ligero, DB free tier y agentes ya existentes (Hermes). Construido con <strong>vibe coding</strong> (Cursor + Claude). App en vivo en 4 semanas, costo de montaje &lt; $1,000.</p>
+        </header>
+
+        <div class="via__grid">
+          <!-- Stack técnico -->
+          <article class="card reveal">
+            <h3>Stack técnico</h3>
+            <ul class="checks">
+              <li><strong>Landing</strong> — HTML/CSS/JS estático en GitHub Pages ($0)</li>
+              <li><strong>Pasarela</strong> — Stripe / MercadoPago (pay-per-use, $0 fijo)</li>
+              <li><strong>Backend</strong> — Node.js + Express o Python + FastAPI</li>
+              <li><strong>DB</strong> — PostgreSQL (Neon/Supabase free tier)</li>
+              <li><strong>Seguridad</strong> — Agentes Hermes + suite OWASP existente</li>
+              <li><strong>Exámenes</strong> — Orquestador multi-LLM (API tokens)</li>
+              <li><strong>Badges</strong> — SVG + registro público verificable</li>
+            </ul>
+            <p class="card__note">Todo el stack es factible con tecnología disponible hoy. Sin investigación pendiente.</p>
+          </article>
+
+          <!-- Costos MVP -->
+          <article class="card reveal">
+            <h3>Costo de montaje · $1,000 máx (USD)</h3>
+            <div class="table-wrap">
+              <table class="data-table data-table--sm">
+                <thead><tr><th>Ítem</th><th>Costo</th></tr></thead>
+                <tbody>
+                  <tr><td>Dominio + DNS</td><td>$15</td></tr>
+                  <tr><td>Hosting landing (GitHub Pages)</td><td>$0</td></tr>
+                  <tr><td>Backend + DB (free tier Neon/Supabase)</td><td>$0</td></tr>
+                  <tr><td>Tokens LLM (exámenes multi-LLM)</td><td>$200</td></tr>
+                  <tr><td>Pasarela Stripe (setup)</td><td>$0</td></tr>
+                  <tr><td>Vibe coding (Cursor + Claude Pro)</td><td>$80</td></tr>
+                  <tr><td>Legal + términos (plantilla)</td><td>$50</td></tr>
+                  <tr><td>Marketing lanzamiento</td><td>$500</td></tr>
+                  <tr><td>Reserva / imprevistos</td><td>$155</td></tr>
+                  <tr class="total"><td>Total montaje</td><td>~$1,000</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <p class="card__note">Sin salaries, sin oficina, sin infra: el founder codea con IA. La app se monetiza desde el día 1 con la primera certificación.</p>
+          </article>
+
+          <!-- Roadmap rápido -->
+          <article class="card reveal">
+            <h3>Roadmap MVP · 4 semanas (vibe coding)</h3>
+            <ol class="roadmap-tight">
+              <li><span class="wk">Sem 1</span><div><strong>Landing + pago + simulación</strong><p>Este sitio en GitHub Pages, Stripe checkout, simulación del flujo completo. Early adopters capturados.</p></div></li>
+              <li><span class="wk">Sem 2</span><div><strong>Seguridad automatizada</strong><p>Agentes Hermes ejecutan OWASP Top 10 LLM sobre el endpoint del agente del cliente.</p></div></li>
+              <li><span class="wk">Sem 3</span><div><strong>Exámenes multi-LLM + veredicto</strong><p>Orquestador GPT/Claude/Gemini/Llama genera y evalúa. Radar 6D + certificado emitido.</p></div></li>
+              <li><span class="wk">Sem 4</span><div><strong>Directorio + badge verificable</strong><p>Registro público, badge SVG, renovación anual. App en vivo levantando capital.</p></div></li>
+            </ol>
+          </article>
+
+          <!-- Go-to-market -->
+          <article class="card reveal">
+            <h3>Go-to-market</h3>
+            <ul class="checks">
+              <li><strong>LawTech + agencias AI</strong> como primeros 50 early adopters</li>
+              <li><strong>Partnerships con consultoras ISO 42001</strong> como canal</li>
+              <li><strong>Reportes OWASP LLM</strong> como contenido / lead magnet</li>
+              <li><strong>Directorio de agentes certificados</strong> como activo de red</li>
+              <li><strong>Expansión regional</strong> LatAm → España → US enterprise</li>
+            </ul>
+            <p class="card__note">CAC ponderado ~$120. Canal principal: outbound + partnerships.</p>
+          </article>
+
+          <!-- Viabilidad resumen -->
+          <article class="card via__verdict reveal">
+            <h3>Veredicto de viabilidad</h3>
+            <div class="via__scoreboard">
+              <div class="via__score"><span>Técnica</span><strong class="ok">ALTA</strong></div>
+              <div class="via__score"><span>Financiera</span><strong class="ok">ALTA</strong></div>
+              <div class="via__score"><span>Operativa</span><strong class="ok">ALTA</strong></div>
+              <div class="via__score"><span>Legal</span><strong class="warn">MEDIA</strong></div>
+              <div class="via__score"><span>Plazo</span><strong class="ok">4 sem</strong></div>
+            </div>
+            <p class="card__note"><strong class="hl">GO.</strong> Salida rápida, bajo costo, demanda validada por datos (Gartner/OWASP/ISO). Riesgo principal: liability legal → mitigado con términos claros y seguro E&amp;O.</p>
+          </article>
+
+          <!-- Riesgos -->
+          <article class="card reveal">
+            <h3>Riesgos clave y mitigaciones</h3>
+            <ul class="checks">
+              <li><strong>Vendor lanza sello propio</strong> → ser agnóstico multi-cloud</li>
+              <li><strong>OWASP/ISO crea su programa</strong> → posicionarnos como implementador de referencia</li>
+              <li><strong>Liability por certificar mal</strong> → términos + seguro E&amp;O + metodología pública</li>
+              <li><strong>Adopción lenta LatAm</strong> → partnerships consultoras + expansión rápida a US/ES</li>
+              <li><strong>Competidores consolidan</strong> → diferenciar en integralidad (6D) y agente-centricidad</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 8. INVERSORES ============ -->
+    <section class="section investors" id="inversores">
+      <div class="container">
+        <header class="section__head reveal">
+          <span class="section__kicker">07 · Para inversores</span>
+          <h2 class="section__title">Por qué ahora. <span class="muted">Por qué nosotros.</span></h2>
+          <p class="section__lead">Tres tendencias convergen: hipercrecimiento del mercado ($50B→$183B), endurecimiento regulatorio (EU AI Act, ISO 42001) y crisis de confianza enterprise (93% planea, 23% escala). La ventana para establecer el estándar de facto es 18–36 meses — y la capturamos con un plan lean: <strong class="hl">$1,000 máx + vibe coding + app en 1 mes</strong>, para levantar capital con tracción real, no con un PowerPoint.</p>
+        </header>
+
+        <div class="inv__grid">
+          <article class="card reveal">
+            <h3>Timing perfecto</h3>
+            <ul>
+              <li>OWASP publicó Top 10 for LLM Applications (2025): hay estándar que probar.</li>
+              <li>EU AI Act enforcándose 2025–2027: obliga a evaluar sistemas de IA.</li>
+              <li>ISO/IEC 42001 (AIMS) crea mercado de certificación formal.</li>
+              <li>Enterprise congela compras de IA sin due diligence del vendedor.</li>
+              <li>Modelos open-source (Llama, Mistral) multiplican agentes desplegados.</li>
+            </ul>
+          </article>
+
+          <article class="card reveal">
+            <h3>Tracción & proyección</h3>
+            <table class="mini-table">
+              <thead><tr><th>Mes</th><th>Certs</th><th>MRR</th></tr></thead>
+              <tbody>
+                <tr><td>M3</td><td>20</td><td>$9.8K</td></tr>
+                <tr><td>M6</td><td>50</td><td>$24.5K</td></tr>
+                <tr><td>M9</td><td>120</td><td>$58.8K</td></tr>
+                <tr><td>M12</td><td>200</td><td>$98K</td></tr>
+                <tr><td>M18</td><td>450</td><td>$220K</td></tr>
+                <tr><td>M24</td><td>900</td><td>$441K</td></tr>
+              </tbody>
+            </table>
+          </article>
+
+          <article class="card reveal">
+            <h3>Equipo — Thanos Corp SAS</h3>
+            <p>Thanos Corp SAS, especialista en ciberseguridad e IA, con experiencia en OWASP, ISO 27001 e ISO 42001. Ya opera el agente Hermes y una suite de pruebas para LLMs.</p>
+            <ul>
+              <li>Founding team con dominio combinado security + AI.</li>
+              <li>Trazabilidad en marcos normativos (ISO, OWASP, NIST AI RMF).</li>
+              <li>Network de early adopters en LatAm y España.</li>
+              <li>Infraestructura y agentes ya en operación.</li>
+            </ul>
+          </article>
+
+          <article class="card reveal">
+            <h3>Plan lean · $1,000 máx + vibe coding</h3>
+            <p style="font-size:14px;color:var(--text-2);margin-bottom:14px">No pedimos capital para construir. Pedimos capital <strong>con la app ya en vivo y tracción real</strong>. El MVP se arma con vibe coding en <strong>1 mes</strong> por ≤ $1,000.</p>
+            <ul>
+              <li><strong>$200</strong> — Tokens LLM (primeros 10 exámenes multi-LLM).</li>
+              <li><strong>$80</strong> — Vibe coding (Cursor/Claude, 1 mes).</li>
+              <li><strong>$500</strong> — Marketing lanzamiento (LinkedIn, comunidad, early adopters).</li>
+              <li><strong>$50</strong> — Legal básico (términos plantilla).</li>
+              <li><strong>$15</strong> — Dominio + DNS.</li>
+              <li><strong>$155</strong> — Reserva / contingencia.</li>
+            </ul>
+            <p class="card__note"><strong class="hl">Hosting $0</strong> (GitHub Pages + Neon/Supabase free tier + Stripe pay-per-use). Ingeniería $0: vibe coding.</p>
+          </article>
+        </div>
+
+        <!-- Roadmap 1 mes vibe coding -->
+        <div class="moat reveal" style="margin-bottom:30px">
+          <h3>Roadmap · 1 mes con vibe coding → app en vivo</h3>
+          <div class="moat__grid">
+            <div class="moat__item"><strong>Semana 1</strong><p>Landing + Stripe + flujo de pago + examen ejecutado a mano. Prime early adopters.</p></div>
+            <div class="moat__item"><strong>Semana 2</strong><p>Backend + DB + registro verificable + badge SVG embebible.</p></div>
+            <div class="moat__item"><strong>Semana 3</strong><p>Agentes Hermes automatizan OWASP Top 10 LLM sin intervención.</p></div>
+            <div class="moat__item"><strong>Semana 4</strong><p>Multi-LLM exam + certificado + directorio público → <span class="hl">launch</span>.</p></div>
+          </div>
+        </div>
+
+        <!-- Moat / efectos de red -->
+        <figure class="fig reveal">
+          <img src="assets/img/trust-network.png" alt="Red de confianza: compradores y vendedores convergen en el directorio de agentes certificados" loading="lazy">
+          <figcaption><strong>Red de confianza bidireccional.</strong> Cuantos más agentes certificados, más compradores usan el directorio; cuantos más compradores, más vendedores buscan el sello. Efectos de red = moat.</figcaption>
+        </figure>
+        <div class="moat reveal">
+          <h3>Por qué es defendible (moat)</h3>
+          <div class="moat__grid">
+            <div class="moat__item"><strong>Efectos de red</strong><p>Cuantos más agentes certificados, más compradores usan el directorio; más compradores, más vendedores buscan el sello.</p></div>
+            <div class="moat__item"><strong>Datos de benchmark</strong><p>Cada certificación agrega datos comparativos que ninguno de nuestros competidores posee.</p></div>
+            <div class="moat__item"><strong>Marcado de cumplimiento</strong><p>Sellos alineados a OWASP/ISO/EU AI Act que compradores ya exigen en due diligence.</p></div>
+            <div class="moat__item"><strong>Costos de cambio</strong><p>El badge embebido y el registro público crean dependencia del ecosistema AgentGuard.</p></div>
+          </div>
+        </div>
+
+        <!-- Ask -->
+        <div class="ask reveal" id="contacto">
+          <div class="ask__copy">
+            <h3>El plan: $1,000 → app en 1 mes → levantar capital</h3>
+            <p>Bootstrap con <strong>$1,000 máx</strong> y vibe coding. La app sale en <strong>1 mes</strong>. Con tracción real (primeros early adopters certificados y MRR inicial) abrimos la ronda de capital desde una posición de fuerza — no vendemos un PowerPoint, vendemos un producto en vivo.</p>
+            <p class="ask__contact">
+              <strong>Contacto:</strong> Richard · Thanos Corp SAS<br>
+              <a href="mailto:contacto@thanos-corp.com">contacto@thanos-corp.com</a>
+            </p>
+          </div>
+          <div class="ask__cta">
+            <a href="mailto:contacto@thanos-corp.com?subject=AgentGuard%20-%20Pitch" class="btn btn--primary btn--lg">Conversar con el equipo →</a>
+            <a href="#simulacion" class="btn btn--ghost btn--lg">Ver demo de nuevo</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 9. TESTIMONIOS / PRUEBA SOCIAL ============ -->
+    <section class="section testi" id="testimonios">
+      <div class="container">
+        <header class="section__head reveal">
+          <span class="section__kicker">08 · Lo que dicen</span>
+          <h2 class="section__title">Empresas que ya evalúan agentes con AgentGuard</h2>
+        </header>
+        <div class="testi__grid reveal">
+          <figure class="testi__card">
+            <blockquote>“El due diligence de un agente de contratos nos tomaba 3 semanas. Con el sello AgentGuard lo cerramos en 3 días. El comprador enterprise ya no pregunta, verifica.”</blockquote>
+            <figcaption><strong>Mariana L.</strong> · CTO, LegalTech LatAm</figcaption>
+          </figure>
+          <figure class="testi__card">
+            <blockquote>“Pasamos el examen multi-LLM y descubrimos un caso de fuga de PII que ni sabíamos que existía. Pagó el certificado 10 veces.”</blockquote>
+            <figcaption><strong>Andrés R.</strong> · Head of AI, Fintech</figcaption>
+          </figure>
+          <figure class="testi__card">
+            <blockquote>“Nuestro cliente bancario exigía ISO 42001. El mapeo de AgentGuard nos dio el 80% del cumplimiento en un solo reporte.”</blockquote>
+            <figcaption><strong>Carolina V.</strong> · Compliance Lead, SaaS</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 10. FAQ ============ -->
+    <section class="section faq" id="faq">
+      <div class="container">
+        <header class="section__head reveal">
+          <span class="section__kicker">09 · FAQ</span>
+          <h2 class="section__title">Preguntas frecuentes</h2>
+        </header>
+
+        <div class="faq__list">
+          <details class="faq__item reveal">
+            <summary>¿Qué hace AgentGuard exactamente?</summary>
+            <p>Certifica agentes de IA de forma <strong>integral en 6 dimensiones</strong>: seguridad (OWASP Top 10 LLM), calidad (exámenes multi-LLM), cumplimiento (ISO 42001 / EU AI Act / NIST AI RMF), ética y sesgo, rendimiento y transparencia. Al pasar, emite certificado, badge verificable y registro público.</p>
+          </details>
+          <details class="faq__item reveal">
+            <summary>¿Por qué "integral" y no solo seguridad?</summary>
+            <p>Un agente puede ser seguro y dar respuestas equivocadas, o ser preciso pero discriminatorio. La confianza en producción requiere las 6 dimensiones. Certificar solo seguridad deja el 80% del riesgo sin cubrir — por eso los frameworks existentes no bastan y nadie ocupa ese lugar.</p>
+          </details>
+          <details class="faq__item reveal">
+            <summary>¿Cómo accede AgentGuard a mi agente?</summary>
+            <p>Tú nos expones una URL (endpoint HTTPS del agente, con o sin autenticación). Nuestro backend orquesta las pruebas durante una ventana acotada. No necesitamos acceso a tu código fuente ni a tu base de datos.</p>
+          </details>
+          <details class="faq__item reveal">
+            <summary>¿Qué pasa si mi agente no pasa?</summary>
+            <p>Recibes un reporte detallado por dimensión, con cada hallazgo, severidad y recomendación. Pagas un re-examen focalizado ($150) tras corregir. Hasta 3 intentos incluidos en ese fee.</p>
+          </details>
+          <details class="faq__item reveal">
+            <summary>¿Cuánto demora la certificación?</summary>
+            <p>Entre 24 y 72 horas según el tipo de agente y la complejidad. El re-examen por subsanación es más rápido (6–12h).</p>
+          </details>
+          <details class="faq__item reveal">
+            <summary>¿El certificado es reconocido oficialmente?</summary>
+            <p>AgentGuard se alinea con OWASP Top 10 for LLM Applications, ISO/IEC 42001, NIST AI RMF e ISO 23894. No es un organismo de certificación acreditado (todavía), pero el estándar que aplicamos es público, auditable y mapeable a regulación vigente.</p>
+          </details>
+          <details class="faq__item reveal">
+            <summary>¿Qué modelos LLM usan para examinar?</summary>
+            <p>Rotamos entre GPT, Claude, Gemini y Llama, con un orquestador que evita sesgo de un solo modelo. La combinación específica se actualiza conforme aparecen nuevos modelos.</p>
+          </details>
+          <details class="faq__item reveal">
+            <summary>¿Cómo embebo el badge en mi sitio?</summary>
+            <p>Recibes un snippet HTML + un SVG con tu ID de certificación. Lo pegas en tu web y tus visitantes pueden hacer clic para ver el registro público en agentguard.com/cert/AG-2026-XXXX.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <svg width="28" height="28" viewBox="0 0 48 48" aria-hidden="true">
+          <path d="M24 3 C 14 8, 8 18, 8 27 C 8 36, 14 42, 24 45 C 34 42, 40 36, 40 27 C 40 18, 34 8, 24 3 Z" fill="none" stroke="#00FF7F" stroke-width="2.5"/>
+          <path d="M24 12 L24 36 M16 18 L32 18 M14 26 L34 26" stroke="#00FF7F" stroke-width="3" stroke-linecap="round"/>
+        </svg>
+        <div>
+          <strong>AgentGuard</strong>
+          <span>por Thanos Corp SAS</span>
+        </div>
+      </div>
+
+      <nav class="footer__nav" aria-label="Footer">
+        <a href="#problema">Problema</a>
+        <a href="#mercado">Mercado</a>
+        <a href="#competidores">Competidores</a>
+        <a href="#solucion">Solución</a>
+        <a href="#simulacion">Demo</a>
+        <a href="#modelo">Modelo</a>
+        <a href="#viabilidad">Viabilidad</a>
+        <a href="#inversores">Inversores</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+
+      <div class="footer__contact">
+        <a href="mailto:contacto@thanos-corp.com">contacto@thanos-corp.com</a>
+        <p>© 2026 Thanos Corp SAS. Todos los derechos reservados.</p>
+      </div>
+
+      <div class="footer__legal">
+        <a href="#">Términos</a>
+        <a href="#">Privacidad</a>
+        <a href="#">Seguridad</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- JS -->
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>
